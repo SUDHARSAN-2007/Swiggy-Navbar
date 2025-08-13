@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Mulish', sans-serif;
+}
+
+.navbar {
+    height: 80px;
+    background-color: white;
+    display: flex;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+}
+
+.nav-address {
+    font-size: 12pt;
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 20%;
+}
+
+.right {
+    display: flex;
+    width: 80%;
+    justify-content: flex-end;
+}
+
+.right ul {
+    display: flex;
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #3d4152;
+    font-size: 16px;
+    font-weight: 700;
+    position: relative;
+    cursor: pointer;
+    gap: 20px;
+    padding: 0 30px;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.hero-text {
+    text-align: left;
+}
+
+.category {
+    display: flex;
+}
+
+.top-restrunt {
+    width: 85%;
+}
+
+.title {
+    font-size: 21px;
+    text-align: left;
+}
+
+.restruntant-head {
+    width: 273px;
+    height: 182px;
+    background: url('../img/subway.avif');
+    background-size: cover;
+    background-repeat: center;
+    background-position: center;
+    border-radius: 9%;
+    display: flex;
+    align-items: end;
+    text-align: center;
+    justify-content: center;
+}
+
+.top-head {
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgb(0, 0, 0, 0.5);
+    font-family: 'mulish';
+}
+
+.restrutant-name {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.restrutant {
+    width: 282px;
+    display: inline-block;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.list {
+    align-items: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.restrutant-rating {
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.restrutant-desc {
+    font-size: 16px;
+    color: rgb(2, 6, 12, 0.6);
+    text-align: left;
+    padding-left: 20px;
+}
+
+.title {
+    display: flex;
+    text-align: left;
+    padding-top: 15px;
+}
+
+.kfc {
+    background: url(../img/kfc.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.mc {
+    background: url(../img/Mc.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.don {
+    background: url(../img/A2B-Logo-PDF-1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.list {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.fliter-list {
+    display: flex;
+    list-style-type: solid black;
+    justify-content: space-evenly;
+
+}
+
+.fliter-list li {
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    height: 38px;
+    list-style-type: none;
+
+}
+
+.footer {
+    width: 85%;
+}
+
+.row1 {
+    display: flex;
+}
+.row1 img {
+    width: 151px;
+    height: 48px;
+
+}
+.row1 h2{
+    font-size: 24px;
+    color: #3c3f45;
+
+}
+.footer-logo{
+    width:129px;
+    height: 48px;
+}
+.copyright{
+    font-size: 16PX;
+    color: rgba(2, 6,12, 0.6);
+}
+.row2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.footer.filter-list{
+    list-style-type: none;
+    text-align: start;
+    font-size: 16px;
+    color: #606369;
+}
+.footer-list li{
+    padding-top: 10px;
+    cursor: poointer;
+}
+.social-links{
+    display: flex;
+    justify-content: space-evenly;
+}
